@@ -7,7 +7,7 @@ name = "LibreERP"
 description.en = "Suite of business apps (ERP: CRM, Accounting, Point of Sale, HR, Purchases...)"
 description.fr = "Une collection d'apps de gestion d'entreprise (ERP : CRM, Comptabilité, Point de Vente, RH, Achats...)"
 
-version = "2026.09.26~ynh1"
+version = "2026.12.05~ynh1"
 
 maintainers = ["ljf"]
 
@@ -68,15 +68,15 @@ ram.runtime = "200M"
 
     # This one is only for the autoupdater to update correctly the version nummer, it won’t be used later
     [resources.sources.main]
-    url = "https://github.com/OCA/OCB/archive/d6c3a882f8a146e5fc24b8ff6eb1ee1fda66a756.tar.gz"
-    sha256 = "47629253471c6510b4a93b6fb9d5af0736a6605227793e572ca540bc24340768"
+    url = "https://github.com/OCA/OCB/archive/f3fb0de8e00f89da1c802ef9329aeb1022cd265b.tar.gz"
+    sha256 = "e02d1815d23bc2ebb572a63ca68fdc6fc193c47d650767ca491814f701c931d3"
     prefetch = false
     autoupdate.upstream = "https://github.com/OCA/OCB"
     autoupdate.strategy = "latest_github_commit"
 
     [resources.sources.main_18_oca]
-    url = "https://github.com/OCA/OCB/archive/d6c3a882f8a146e5fc24b8ff6eb1ee1fda66a756.tar.gz"
-    sha256 = "47629253471c6510b4a93b6fb9d5af0736a6605227793e572ca540bc24340768"
+    url = "https://github.com/OCA/OCB/archive/f3fb0de8e00f89da1c802ef9329aeb1022cd265b.tar.gz"
+    sha256 = "e02d1815d23bc2ebb572a63ca68fdc6fc193c47d650767ca491814f701c931d3"
     prefetch = false
 
     autoupdate.upstream = "https://github.com/OCA/OCB"
@@ -84,8 +84,8 @@ ram.runtime = "200M"
     autoupdate.branch = "18.0"
 
     [resources.sources.main_17_oca]
-    url = "https://github.com/OCA/OCB/archive/6035503013c29918acfd4cfbe146f8414329801e.tar.gz"
-    sha256 = "ca34abca62e221914d6cf9695ead88a0ce94f97db4763027a3e2a6e848496ffa"
+    url = "https://github.com/OCA/OCB/archive/cdf69da6f522c1483b6b717bbe2d0bcc0388eb58.tar.gz"
+    sha256 = "a3ec4063975ffecd81fbb7428c8f3dac19b14691d930594b1ae799158c51d4ae"
     prefetch = false
 
     autoupdate.upstream = "https://github.com/OCA/OCB"
@@ -93,8 +93,8 @@ ram.runtime = "200M"
     autoupdate.branch = "17.0"
 
     [resources.sources.main_16_oca]
-    url = "https://github.com/OCA/OCB/archive/3d4cbddeb161a5df05d53fa1dfdc23403e0da419.tar.gz"
-    sha256 = "d9c8714a4f8a167d2d983b50ce7da07718403eb030836b3fcc0211100cea53dd"
+    url = "https://github.com/OCA/OCB/archive/7815f17d67c34823196d6576d7a2c615c8a01cc7.tar.gz"
+    sha256 = "b83bb20a3663f48817378b2eabd44909c2d51d6fe7bb0086671fc5218a62e564"
     prefetch = false
 
     autoupdate.upstream = "https://github.com/OCA/OCB"
