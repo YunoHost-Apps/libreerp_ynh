@@ -90,7 +90,6 @@ template=env['res.users'].create({
   'password':'',
   'name':'template',
   'email':'template',
-  'sel_groups_9_10':9,
   'tz':'$tz',
   'lang':'$lang'
 })
